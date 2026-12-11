@@ -24,7 +24,7 @@ const MIN_BUY_SHARE = 0.95; // quality tier: almost no selling yet
 const FILLER_BUY_SHARE = 0.72; // filler tier: looser, tiny stake
 const RECENT_SLOTS = 160; // momentum lookback (~1 min)
 const MIN_RECENT_GAIN = 0.08; // still rising into the buy
-const MAX_RECENT_GAIN = 0.8; // but not +250% in a minute (top tick risk)
+const MAX_RECENT_GAIN = 0.8; // but not +80% in a minute (top tick risk)
 // Sizing: modest fixed stake, always inside the 1%-of-reserve order cap.
 const STAKE_SOL = 0.35;
 const FILLER_STAKE_SOL = 0.0125; // just over the 0.01 SOL round-trip bar
@@ -32,10 +32,10 @@ const MIN_STAKE_SOL = 0.0125; // guardrail round trips need >= 0.01 SOL buys
 // Exits.
 const STOP_LOSS = -0.1;
 const TAKE_PROFIT = 0.18; // bank small wins: fees are ~2.5% round trip
-const TRAIL_ARM = 0.12; // trailing stop arms once up 35%
-const TRAIL_DROP = 0.12; // sell on a 30% pullback from the peak mark
-const MAX_HOLD_SLOTS = 1_200; // ~24 min hard time stop
-const STALE_SLOTS = 200; // ~6 min with no real gain: free the slot
+const TRAIL_ARM = 0.12; // trailing stop arms once up 12%
+const TRAIL_DROP = 0.12; // sell on a 12% pullback from the peak mark
+const MAX_HOLD_SLOTS = 1_200; // ~8 min hard time stop
+const STALE_SLOTS = 200; // ~80 s with no real gain: free the slot
 const BUY_SLIPPAGE_BPS = 900;
 const SELL_SLIPPAGE_BPS = 1_800; // exits must fill; a rejected sell is worse
 
